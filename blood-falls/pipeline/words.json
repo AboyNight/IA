@@ -1,0 +1,701 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.32,
+   "text": " Imaginez une cascade rouge sang, en plein milieu de l'antharctique."
+  },
+  {
+   "start": 4.72,
+   "end": 9.7,
+   "text": " Elle s'appelle Blood Falls, et pendant des années, les scientifiques ont cherché à comprendre ce phénomène."
+  },
+  {
+   "start": 10.06,
+   "end": 14.16,
+   "text": " Mais contrairement à ce qu'on pourrait croire, ce n'est pas du sang, ni même une algue rouge."
+  },
+  {
+   "start": 14.5,
+   "end": 18.22,
+   "text": " Sous le glacier Taylor se cache une eau extrêmement salée, riche en fer,"
+  },
+  {
+   "start": 18.56,
+   "end": 20.76,
+   "text": " prisonnière de la glace depuis des millions d'années."
+  },
+  {
+   "start": 20.94,
+   "end": 23.46,
+   "text": " Quand ces taux finissent par sortir du glacier et rencontre l'air,"
+  },
+  {
+   "start": 23.74,
+   "end": 26.16,
+   "text": " le fer s'oxide et forme des particules rougeâtres."
+  },
+  {
+   "start": 26.16,
+   "end": 30.62,
+   "text": " Et le plus incroyable, c'est que cette eau glacial abrite encore des micro-organismes"
+  },
+  {
+   "start": 30.62,
+   "end": 33.62,
+   "text": " capables de survivre dans l'obscurité, sans oxygène."
+  },
+  {
+   "start": 33.86,
+   "end": 38.14,
+   "text": " Une véritable rivière rouge cachée sous l'un des endroits les plus froids de la planète."
+  }
+ ],
+ "words": [
+  {
+   "w": "Imaginez",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "w": "une",
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "w": "cascade",
+   "start": 0.9,
+   "end": 1.28
+  },
+  {
+   "w": "rouge",
+   "start": 1.28,
+   "end": 1.8
+  },
+  {
+   "w": "sang,",
+   "start": 1.8,
+   "end": 2.22
+  },
+  {
+   "w": "en",
+   "start": 2.5,
+   "end": 2.88
+  },
+  {
+   "w": "plein",
+   "start": 2.88,
+   "end": 3.26
+  },
+  {
+   "w": "milieu",
+   "start": 3.26,
+   "end": 3.6
+  },
+  {
+   "w": "de",
+   "start": 3.6,
+   "end": 3.74
+  },
+  {
+   "w": "l",
+   "start": 3.74,
+   "end": 3.8
+  },
+  {
+   "w": "'antharctique.",
+   "start": 3.8,
+   "end": 4.32
+  },
+  {
+   "w": "Elle",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "w": "s",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "w": "'appelle",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "w": "Blood",
+   "start": 5.22,
+   "end": 5.56
+  },
+  {
+   "w": "Falls,",
+   "start": 5.56,
+   "end": 5.9
+  },
+  {
+   "w": "et",
+   "start": 6.3,
+   "end": 6.4
+  },
+  {
+   "w": "pendant",
+   "start": 6.4,
+   "end": 6.6
+  },
+  {
+   "w": "des",
+   "start": 6.6,
+   "end": 6.9
+  },
+  {
+   "w": "années,",
+   "start": 6.9,
+   "end": 7.2
+  },
+  {
+   "w": "les",
+   "start": 7.46,
+   "end": 7.54
+  },
+  {
+   "w": "scientifiques",
+   "start": 7.54,
+   "end": 7.96
+  },
+  {
+   "w": "ont",
+   "start": 7.96,
+   "end": 8.1
+  },
+  {
+   "w": "cherché",
+   "start": 8.1,
+   "end": 8.48
+  },
+  {
+   "w": "à",
+   "start": 8.48,
+   "end": 8.58
+  },
+  {
+   "w": "comprendre",
+   "start": 8.58,
+   "end": 8.98
+  },
+  {
+   "w": "ce",
+   "start": 8.98,
+   "end": 9.24
+  },
+  {
+   "w": "phénomène.",
+   "start": 9.24,
+   "end": 9.7
+  },
+  {
+   "w": "Mais",
+   "start": 10.06,
+   "end": 10.32
+  },
+  {
+   "w": "contrairement",
+   "start": 10.32,
+   "end": 10.9
+  },
+  {
+   "w": "à",
+   "start": 10.9,
+   "end": 11.02
+  },
+  {
+   "w": "ce",
+   "start": 11.02,
+   "end": 11.08
+  },
+  {
+   "w": "qu",
+   "start": 11.08,
+   "end": 11.18
+  },
+  {
+   "w": "'on",
+   "start": 11.18,
+   "end": 11.2
+  },
+  {
+   "w": "pourrait",
+   "start": 11.2,
+   "end": 11.38
+  },
+  {
+   "w": "croire,",
+   "start": 11.38,
+   "end": 11.88
+  },
+  {
+   "w": "ce",
+   "start": 12.1,
+   "end": 12.24
+  },
+  {
+   "w": "n",
+   "start": 12.24,
+   "end": 12.28
+  },
+  {
+   "w": "'est",
+   "start": 12.28,
+   "end": 12.32
+  },
+  {
+   "w": "pas",
+   "start": 12.32,
+   "end": 12.44
+  },
+  {
+   "w": "du",
+   "start": 12.44,
+   "end": 12.6
+  },
+  {
+   "w": "sang,",
+   "start": 12.6,
+   "end": 12.8
+  },
+  {
+   "w": "ni",
+   "start": 13.1,
+   "end": 13.36
+  },
+  {
+   "w": "même",
+   "start": 13.36,
+   "end": 13.54
+  },
+  {
+   "w": "une",
+   "start": 13.54,
+   "end": 13.68
+  },
+  {
+   "w": "algue",
+   "start": 13.68,
+   "end": 13.9
+  },
+  {
+   "w": "rouge.",
+   "start": 13.9,
+   "end": 14.16
+  },
+  {
+   "w": "Sous",
+   "start": 14.5,
+   "end": 14.7
+  },
+  {
+   "w": "le",
+   "start": 14.7,
+   "end": 14.82
+  },
+  {
+   "w": "glacier",
+   "start": 14.82,
+   "end": 15.04
+  },
+  {
+   "w": "Taylor",
+   "start": 15.04,
+   "end": 15.46
+  },
+  {
+   "w": "se",
+   "start": 15.46,
+   "end": 15.76
+  },
+  {
+   "w": "cache",
+   "start": 15.76,
+   "end": 15.9
+  },
+  {
+   "w": "une",
+   "start": 15.9,
+   "end": 16.16
+  },
+  {
+   "w": "eau",
+   "start": 16.16,
+   "end": 16.38
+  },
+  {
+   "w": "extrêmement",
+   "start": 16.38,
+   "end": 16.86
+  },
+  {
+   "w": "salée,",
+   "start": 16.86,
+   "end": 17.4
+  },
+  {
+   "w": "riche",
+   "start": 17.68,
+   "end": 17.9
+  },
+  {
+   "w": "en",
+   "start": 17.9,
+   "end": 18.0
+  },
+  {
+   "w": "fer,",
+   "start": 18.0,
+   "end": 18.22
+  },
+  {
+   "w": "prisonnière",
+   "start": 18.56,
+   "end": 18.98
+  },
+  {
+   "w": "de",
+   "start": 18.98,
+   "end": 19.08
+  },
+  {
+   "w": "la",
+   "start": 19.08,
+   "end": 19.2
+  },
+  {
+   "w": "glace",
+   "start": 19.2,
+   "end": 19.44
+  },
+  {
+   "w": "depuis",
+   "start": 19.44,
+   "end": 19.64
+  },
+  {
+   "w": "des",
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "w": "millions",
+   "start": 19.9,
+   "end": 20.32
+  },
+  {
+   "w": "d",
+   "start": 20.32,
+   "end": 20.54
+  },
+  {
+   "w": "'années.",
+   "start": 20.54,
+   "end": 20.76
+  },
+  {
+   "w": "Quand",
+   "start": 20.94,
+   "end": 21.04
+  },
+  {
+   "w": "ces",
+   "start": 21.04,
+   "end": 21.18
+  },
+  {
+   "w": "taux",
+   "start": 21.18,
+   "end": 21.32
+  },
+  {
+   "w": "finissent",
+   "start": 21.32,
+   "end": 21.56
+  },
+  {
+   "w": "par",
+   "start": 21.56,
+   "end": 21.72
+  },
+  {
+   "w": "sortir",
+   "start": 21.72,
+   "end": 22.02
+  },
+  {
+   "w": "du",
+   "start": 22.02,
+   "end": 22.22
+  },
+  {
+   "w": "glacier",
+   "start": 22.22,
+   "end": 22.54
+  },
+  {
+   "w": "et",
+   "start": 22.54,
+   "end": 22.8
+  },
+  {
+   "w": "rencontre",
+   "start": 22.8,
+   "end": 23.16
+  },
+  {
+   "w": "l",
+   "start": 23.16,
+   "end": 23.34
+  },
+  {
+   "w": "'air,",
+   "start": 23.34,
+   "end": 23.46
+  },
+  {
+   "w": "le",
+   "start": 23.74,
+   "end": 23.84
+  },
+  {
+   "w": "fer",
+   "start": 23.84,
+   "end": 24.0
+  },
+  {
+   "w": "s",
+   "start": 24.0,
+   "end": 24.18
+  },
+  {
+   "w": "'oxide",
+   "start": 24.18,
+   "end": 24.56
+  },
+  {
+   "w": "et",
+   "start": 24.56,
+   "end": 24.78
+  },
+  {
+   "w": "forme",
+   "start": 24.78,
+   "end": 24.98
+  },
+  {
+   "w": "des",
+   "start": 24.98,
+   "end": 25.14
+  },
+  {
+   "w": "particules",
+   "start": 25.14,
+   "end": 25.6
+  },
+  {
+   "w": "rougeâtres.",
+   "start": 25.6,
+   "end": 26.16
+  },
+  {
+   "w": "Et",
+   "start": 26.16,
+   "end": 26.52
+  },
+  {
+   "w": "le",
+   "start": 26.52,
+   "end": 26.64
+  },
+  {
+   "w": "plus",
+   "start": 26.64,
+   "end": 26.8
+  },
+  {
+   "w": "incroyable,",
+   "start": 26.8,
+   "end": 27.46
+  },
+  {
+   "w": "c",
+   "start": 27.62,
+   "end": 27.78
+  },
+  {
+   "w": "'est",
+   "start": 27.78,
+   "end": 27.84
+  },
+  {
+   "w": "que",
+   "start": 27.84,
+   "end": 27.94
+  },
+  {
+   "w": "cette",
+   "start": 27.94,
+   "end": 28.08
+  },
+  {
+   "w": "eau",
+   "start": 28.08,
+   "end": 28.28
+  },
+  {
+   "w": "glacial",
+   "start": 28.28,
+   "end": 28.66
+  },
+  {
+   "w": "abrite",
+   "start": 28.66,
+   "end": 29.1
+  },
+  {
+   "w": "encore",
+   "start": 29.1,
+   "end": 29.48
+  },
+  {
+   "w": "des",
+   "start": 29.48,
+   "end": 29.74
+  },
+  {
+   "w": "micro",
+   "start": 29.74,
+   "end": 29.98
+  },
+  {
+   "w": "-organismes",
+   "start": 29.98,
+   "end": 30.62
+  },
+  {
+   "w": "capables",
+   "start": 30.62,
+   "end": 31.0
+  },
+  {
+   "w": "de",
+   "start": 31.0,
+   "end": 31.12
+  },
+  {
+   "w": "survivre",
+   "start": 31.12,
+   "end": 31.68
+  },
+  {
+   "w": "dans",
+   "start": 31.68,
+   "end": 31.78
+  },
+  {
+   "w": "l",
+   "start": 31.78,
+   "end": 31.94
+  },
+  {
+   "w": "'obscurité,",
+   "start": 31.94,
+   "end": 32.52
+  },
+  {
+   "w": "sans",
+   "start": 32.74,
+   "end": 33.0
+  },
+  {
+   "w": "oxygène.",
+   "start": 33.0,
+   "end": 33.62
+  },
+  {
+   "w": "Une",
+   "start": 33.86,
+   "end": 34.0
+  },
+  {
+   "w": "véritable",
+   "start": 34.0,
+   "end": 34.5
+  },
+  {
+   "w": "rivière",
+   "start": 34.5,
+   "end": 35.04
+  },
+  {
+   "w": "rouge",
+   "start": 35.04,
+   "end": 35.32
+  },
+  {
+   "w": "cachée",
+   "start": 35.32,
+   "end": 36.1
+  },
+  {
+   "w": "sous",
+   "start": 36.1,
+   "end": 36.24
+  },
+  {
+   "w": "l",
+   "start": 36.24,
+   "end": 36.36
+  },
+  {
+   "w": "'un",
+   "start": 36.36,
+   "end": 36.42
+  },
+  {
+   "w": "des",
+   "start": 36.42,
+   "end": 36.52
+  },
+  {
+   "w": "endroits",
+   "start": 36.52,
+   "end": 36.92
+  },
+  {
+   "w": "les",
+   "start": 36.92,
+   "end": 37.0
+  },
+  {
+   "w": "plus",
+   "start": 37.0,
+   "end": 37.16
+  },
+  {
+   "w": "froids",
+   "start": 37.16,
+   "end": 37.58
+  },
+  {
+   "w": "de",
+   "start": 37.58,
+   "end": 37.64
+  },
+  {
+   "w": "la",
+   "start": 37.64,
+   "end": 37.74
+  },
+  {
+   "w": "planète.",
+   "start": 37.74,
+   "end": 38.14
+  }
+ ]
+}
