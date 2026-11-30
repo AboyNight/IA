@@ -1,0 +1,791 @@
+{
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.82,
+   "text": " Imagine si les fleurs cachaient des dessins que tu ne peux absolument pas voir."
+  },
+  {
+   "start": 4.16,
+   "end": 5.96,
+   "text": " Eh bien, c'est réellement le cas."
+  },
+  {
+   "start": 6.32,
+   "end": 9.84,
+   "text": " Les abeilles peuvent voir les ultraviolets, une lumière invisible pour nos yeux."
+  },
+  {
+   "start": 10.08,
+   "end": 13.08,
+   "text": " Et certaines fleurs possèdent des motifs ultraviolets sur leur pétale."
+  },
+  {
+   "start": 13.34,
+   "end": 15.74,
+   "text": " Pour nous, la fleur paraît parfaitement l'uniforme."
+  },
+  {
+   "start": 15.92,
+   "end": 19.48,
+   "text": " Mais pour une abeille, certaines parties peuvent apparaître beaucoup plus sombres que d'autres."
+  },
+  {
+   "start": 19.72,
+   "end": 25.1,
+   "text": " Ces motifs peuvent former une sorte de cible qui guide l'abeille vers le centre de la fleur, là où elle peut trouver du nectar."
+  },
+  {
+   "start": 25.52,
+   "end": 28.96,
+   "text": " Et le plus fou, c'est que ces dessins ne sont pas forcément des couleurs qui brillent."
+  },
+  {
+   "start": 28.96,
+   "end": 33.26,
+   "text": " Ils apparaissent simplement parce que certaines parties de la fleur absorbe les ultraviolets,"
+  },
+  {
+   "start": 33.38,
+   "end": 34.82,
+   "text": " tandis que d'autres les réfléchissent."
+  },
+  {
+   "start": 35.1,
+   "end": 39.96,
+   "text": " La prochaine fois que tu regarderas une fleur, rappelles-toi, tu ne vois peut-être même pas tous ces détails."
+  }
+ ],
+ "words": [
+  {
+   "w": "Imagine",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "si",
+   "start": 0.36,
+   "end": 0.76
+  },
+  {
+   "w": "les",
+   "start": 0.76,
+   "end": 0.96
+  },
+  {
+   "w": "fleurs",
+   "start": 0.96,
+   "end": 1.22
+  },
+  {
+   "w": "cachaient",
+   "start": 1.22,
+   "end": 1.54
+  },
+  {
+   "w": "des",
+   "start": 1.54,
+   "end": 1.66
+  },
+  {
+   "w": "dessins",
+   "start": 1.66,
+   "end": 2.02
+  },
+  {
+   "w": "que",
+   "start": 2.02,
+   "end": 2.16
+  },
+  {
+   "w": "tu",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "w": "ne",
+   "start": 2.3,
+   "end": 2.42
+  },
+  {
+   "w": "peux",
+   "start": 2.42,
+   "end": 2.7
+  },
+  {
+   "w": "absolument",
+   "start": 2.7,
+   "end": 3.16
+  },
+  {
+   "w": "pas",
+   "start": 3.16,
+   "end": 3.5
+  },
+  {
+   "w": "voir.",
+   "start": 3.5,
+   "end": 3.82
+  },
+  {
+   "w": "Eh",
+   "start": 4.16,
+   "end": 4.6
+  },
+  {
+   "w": "bien,",
+   "start": 4.6,
+   "end": 4.76
+  },
+  {
+   "w": "c",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "w": "'est",
+   "start": 5.22,
+   "end": 5.28
+  },
+  {
+   "w": "réellement",
+   "start": 5.28,
+   "end": 5.68
+  },
+  {
+   "w": "le",
+   "start": 5.68,
+   "end": 5.82
+  },
+  {
+   "w": "cas.",
+   "start": 5.82,
+   "end": 5.96
+  },
+  {
+   "w": "Les",
+   "start": 6.32,
+   "end": 6.38
+  },
+  {
+   "w": "abeilles",
+   "start": 6.38,
+   "end": 6.74
+  },
+  {
+   "w": "peuvent",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "w": "voir",
+   "start": 6.9,
+   "end": 7.12
+  },
+  {
+   "w": "les",
+   "start": 7.12,
+   "end": 7.26
+  },
+  {
+   "w": "ultraviolets,",
+   "start": 7.26,
+   "end": 8.08
+  },
+  {
+   "w": "une",
+   "start": 8.26,
+   "end": 8.36
+  },
+  {
+   "w": "lumière",
+   "start": 8.36,
+   "end": 8.62
+  },
+  {
+   "w": "invisible",
+   "start": 8.62,
+   "end": 9.24
+  },
+  {
+   "w": "pour",
+   "start": 9.24,
+   "end": 9.5
+  },
+  {
+   "w": "nos",
+   "start": 9.5,
+   "end": 9.64
+  },
+  {
+   "w": "yeux.",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "w": "Et",
+   "start": 10.08,
+   "end": 10.1
+  },
+  {
+   "w": "certaines",
+   "start": 10.1,
+   "end": 10.4
+  },
+  {
+   "w": "fleurs",
+   "start": 10.4,
+   "end": 10.8
+  },
+  {
+   "w": "possèdent",
+   "start": 10.8,
+   "end": 11.14
+  },
+  {
+   "w": "des",
+   "start": 11.14,
+   "end": 11.32
+  },
+  {
+   "w": "motifs",
+   "start": 11.32,
+   "end": 11.62
+  },
+  {
+   "w": "ultraviolets",
+   "start": 11.62,
+   "end": 12.42
+  },
+  {
+   "w": "sur",
+   "start": 12.42,
+   "end": 12.56
+  },
+  {
+   "w": "leur",
+   "start": 12.56,
+   "end": 12.7
+  },
+  {
+   "w": "pétale.",
+   "start": 12.7,
+   "end": 13.08
+  },
+  {
+   "w": "Pour",
+   "start": 13.34,
+   "end": 13.5
+  },
+  {
+   "w": "nous,",
+   "start": 13.5,
+   "end": 13.68
+  },
+  {
+   "w": "la",
+   "start": 14.0,
+   "end": 14.06
+  },
+  {
+   "w": "fleur",
+   "start": 14.06,
+   "end": 14.28
+  },
+  {
+   "w": "paraît",
+   "start": 14.28,
+   "end": 14.64
+  },
+  {
+   "w": "parfaitement",
+   "start": 14.64,
+   "end": 15.14
+  },
+  {
+   "w": "l",
+   "start": 15.14,
+   "end": 15.26
+  },
+  {
+   "w": "'uniforme.",
+   "start": 15.26,
+   "end": 15.74
+  },
+  {
+   "w": "Mais",
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "w": "pour",
+   "start": 16.0,
+   "end": 16.14
+  },
+  {
+   "w": "une",
+   "start": 16.14,
+   "end": 16.26
+  },
+  {
+   "w": "abeille,",
+   "start": 16.26,
+   "end": 16.64
+  },
+  {
+   "w": "certaines",
+   "start": 16.82,
+   "end": 17.08
+  },
+  {
+   "w": "parties",
+   "start": 17.08,
+   "end": 17.44
+  },
+  {
+   "w": "peuvent",
+   "start": 17.44,
+   "end": 17.68
+  },
+  {
+   "w": "apparaître",
+   "start": 17.68,
+   "end": 18.06
+  },
+  {
+   "w": "beaucoup",
+   "start": 18.06,
+   "end": 18.54
+  },
+  {
+   "w": "plus",
+   "start": 18.54,
+   "end": 18.8
+  },
+  {
+   "w": "sombres",
+   "start": 18.8,
+   "end": 19.02
+  },
+  {
+   "w": "que",
+   "start": 19.02,
+   "end": 19.22
+  },
+  {
+   "w": "d",
+   "start": 19.22,
+   "end": 19.32
+  },
+  {
+   "w": "'autres.",
+   "start": 19.32,
+   "end": 19.48
+  },
+  {
+   "w": "Ces",
+   "start": 19.72,
+   "end": 19.9
+  },
+  {
+   "w": "motifs",
+   "start": 19.9,
+   "end": 20.24
+  },
+  {
+   "w": "peuvent",
+   "start": 20.24,
+   "end": 20.42
+  },
+  {
+   "w": "former",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "w": "une",
+   "start": 20.68,
+   "end": 20.84
+  },
+  {
+   "w": "sorte",
+   "start": 20.84,
+   "end": 21.0
+  },
+  {
+   "w": "de",
+   "start": 21.0,
+   "end": 21.24
+  },
+  {
+   "w": "cible",
+   "start": 21.24,
+   "end": 21.68
+  },
+  {
+   "w": "qui",
+   "start": 21.68,
+   "end": 21.92
+  },
+  {
+   "w": "guide",
+   "start": 21.92,
+   "end": 22.2
+  },
+  {
+   "w": "l",
+   "start": 22.2,
+   "end": 22.36
+  },
+  {
+   "w": "'abeille",
+   "start": 22.36,
+   "end": 22.58
+  },
+  {
+   "w": "vers",
+   "start": 22.58,
+   "end": 22.72
+  },
+  {
+   "w": "le",
+   "start": 22.72,
+   "end": 22.88
+  },
+  {
+   "w": "centre",
+   "start": 22.88,
+   "end": 23.16
+  },
+  {
+   "w": "de",
+   "start": 23.16,
+   "end": 23.36
+  },
+  {
+   "w": "la",
+   "start": 23.36,
+   "end": 23.48
+  },
+  {
+   "w": "fleur,",
+   "start": 23.48,
+   "end": 23.82
+  },
+  {
+   "w": "là",
+   "start": 23.94,
+   "end": 24.16
+  },
+  {
+   "w": "où",
+   "start": 24.16,
+   "end": 24.3
+  },
+  {
+   "w": "elle",
+   "start": 24.3,
+   "end": 24.36
+  },
+  {
+   "w": "peut",
+   "start": 24.36,
+   "end": 24.5
+  },
+  {
+   "w": "trouver",
+   "start": 24.5,
+   "end": 24.72
+  },
+  {
+   "w": "du",
+   "start": 24.72,
+   "end": 24.86
+  },
+  {
+   "w": "nectar.",
+   "start": 24.86,
+   "end": 25.1
+  },
+  {
+   "w": "Et",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "w": "le",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "w": "plus",
+   "start": 25.8,
+   "end": 25.98
+  },
+  {
+   "w": "fou,",
+   "start": 25.98,
+   "end": 26.18
+  },
+  {
+   "w": "c",
+   "start": 26.46,
+   "end": 26.58
+  },
+  {
+   "w": "'est",
+   "start": 26.58,
+   "end": 26.64
+  },
+  {
+   "w": "que",
+   "start": 26.64,
+   "end": 26.72
+  },
+  {
+   "w": "ces",
+   "start": 26.72,
+   "end": 26.84
+  },
+  {
+   "w": "dessins",
+   "start": 26.84,
+   "end": 27.14
+  },
+  {
+   "w": "ne",
+   "start": 27.14,
+   "end": 27.24
+  },
+  {
+   "w": "sont",
+   "start": 27.24,
+   "end": 27.38
+  },
+  {
+   "w": "pas",
+   "start": 27.38,
+   "end": 27.64
+  },
+  {
+   "w": "forcément",
+   "start": 27.64,
+   "end": 28.0
+  },
+  {
+   "w": "des",
+   "start": 28.0,
+   "end": 28.2
+  },
+  {
+   "w": "couleurs",
+   "start": 28.2,
+   "end": 28.48
+  },
+  {
+   "w": "qui",
+   "start": 28.48,
+   "end": 28.6
+  },
+  {
+   "w": "brillent.",
+   "start": 28.6,
+   "end": 28.96
+  },
+  {
+   "w": "Ils",
+   "start": 28.96,
+   "end": 29.24
+  },
+  {
+   "w": "apparaissent",
+   "start": 29.24,
+   "end": 29.74
+  },
+  {
+   "w": "simplement",
+   "start": 29.74,
+   "end": 30.1
+  },
+  {
+   "w": "parce",
+   "start": 30.1,
+   "end": 30.42
+  },
+  {
+   "w": "que",
+   "start": 30.42,
+   "end": 30.56
+  },
+  {
+   "w": "certaines",
+   "start": 30.56,
+   "end": 30.86
+  },
+  {
+   "w": "parties",
+   "start": 30.86,
+   "end": 31.2
+  },
+  {
+   "w": "de",
+   "start": 31.2,
+   "end": 31.38
+  },
+  {
+   "w": "la",
+   "start": 31.38,
+   "end": 31.5
+  },
+  {
+   "w": "fleur",
+   "start": 31.5,
+   "end": 31.8
+  },
+  {
+   "w": "absorbe",
+   "start": 31.8,
+   "end": 32.48
+  },
+  {
+   "w": "les",
+   "start": 32.48,
+   "end": 32.6
+  },
+  {
+   "w": "ultraviolets,",
+   "start": 32.6,
+   "end": 33.26
+  },
+  {
+   "w": "tandis",
+   "start": 33.38,
+   "end": 33.72
+  },
+  {
+   "w": "que",
+   "start": 33.72,
+   "end": 33.82
+  },
+  {
+   "w": "d",
+   "start": 33.82,
+   "end": 33.98
+  },
+  {
+   "w": "'autres",
+   "start": 33.98,
+   "end": 34.12
+  },
+  {
+   "w": "les",
+   "start": 34.12,
+   "end": 34.26
+  },
+  {
+   "w": "réfléchissent.",
+   "start": 34.26,
+   "end": 34.82
+  },
+  {
+   "w": "La",
+   "start": 35.1,
+   "end": 35.22
+  },
+  {
+   "w": "prochaine",
+   "start": 35.22,
+   "end": 35.46
+  },
+  {
+   "w": "fois",
+   "start": 35.46,
+   "end": 35.68
+  },
+  {
+   "w": "que",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "w": "tu",
+   "start": 35.76,
+   "end": 35.84
+  },
+  {
+   "w": "regarderas",
+   "start": 35.84,
+   "end": 36.22
+  },
+  {
+   "w": "une",
+   "start": 36.22,
+   "end": 36.34
+  },
+  {
+   "w": "fleur,",
+   "start": 36.34,
+   "end": 36.76
+  },
+  {
+   "w": "rappelles",
+   "start": 36.94,
+   "end": 37.26
+  },
+  {
+   "w": "-toi,",
+   "start": 37.26,
+   "end": 37.44
+  },
+  {
+   "w": "tu",
+   "start": 37.74,
+   "end": 37.82
+  },
+  {
+   "w": "ne",
+   "start": 37.82,
+   "end": 37.9
+  },
+  {
+   "w": "vois",
+   "start": 37.9,
+   "end": 38.02
+  },
+  {
+   "w": "peut",
+   "start": 38.02,
+   "end": 38.22
+  },
+  {
+   "w": "-être",
+   "start": 38.22,
+   "end": 38.38
+  },
+  {
+   "w": "même",
+   "start": 38.38,
+   "end": 38.74
+  },
+  {
+   "w": "pas",
+   "start": 38.74,
+   "end": 39.04
+  },
+  {
+   "w": "tous",
+   "start": 39.04,
+   "end": 39.36
+  },
+  {
+   "w": "ces",
+   "start": 39.36,
+   "end": 39.56
+  },
+  {
+   "w": "détails.",
+   "start": 39.56,
+   "end": 39.96
+  }
+ ]
+}
