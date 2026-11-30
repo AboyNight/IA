@@ -117,7 +117,7 @@ def whoosh(t0, dur=0.6, pan=0.0, gain=0.4):
     audio[n0:n0 + m, 0] += sig * e * gain * l
     audio[n0:n0 + m, 1] += sig * e * gain * r
 
-cuts = [5.10, 6.85, 11.90, 19.95, 24.50, 28.80, 35.95]
+cuts = [2.00, 5.10, 6.85, 9.60, 11.90, 19.95, 24.50, 28.80, 32.45, 35.95, 40.40]
 for k, c in enumerate(cuts):
     whoosh(c - 0.14, pan=(-1) ** k * 0.4, gain=0.40)
 
